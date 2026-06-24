@@ -18,7 +18,7 @@ Notifications
 
 
 > **Overview**
-> View and manage all domain notifications. Track total, unread, and read counts. Mark notifications as read, delete them, or click to open the related resource.
+> View and manage all domain notifications. Track total, unread, and read counts, mark notifications as read, delete them, or click to open the related resource. Notifications are automatically removed 7 days after they occur.
 
 ## ⚙️ Sub-Features
 
@@ -27,7 +27,7 @@ Notifications
 
 
 **Description:**
-Three stat cards (Total, Unread, Read) with info bar and settings shortcut. Paginated DataTableV2 showing Title (with unread dot indicator and bold text) and Description columns. Actions: Mark as read, Delete. Click row to open linked resource in new tab.
+Three stat cards (Total, Unread, Read) and a paginated table of notifications (Title with unread indicator, Description) with mark-as-read and delete actions; clicking a row opens the linked resource. Shows an empty state when there are no notifications.
 
 
 ---

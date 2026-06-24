@@ -7,7 +7,7 @@ Endpoints
 
 * [🔐 Endpoints](#-endpoints)
 	* [⚙️ Sub-Features](#-sub-features)
-		* [1. 🔧 Device Inventory](#1--device-inventory)
+		* [1. 🔧 Workstations Inventory](#1--workstations-inventory)
 		* [2. 🔧 Device Detail](#2--device-detail)
 		* [3. 🔧 CI/CD Inventory](#3--cicd-inventory)
 	* [📋 Contents](#-contents)
@@ -20,25 +20,25 @@ Endpoints
 
 
 > **Overview**
-> Browse and manage all monitored endpoints (workstations and CI/CD runners). View device evolution over time, filter by OS, toggle between all and live devices, and drill into individual device details with security scores, threat analysis, and policy compliance.
+> Browse and manage all monitored endpoints. Workstations and CI/CD runners each have their own view with an evolution chart, OS filters, an all/live toggle, search, and sorting. Drill into a device for its security score, threat analysis, and policy compliance.
 
 ## ⚙️ Sub-Features
 
 
-### 1. 🔧 Device Inventory
+### 1. 🔧 Workstations Inventory
 
 
 **Description:**
-An endpoint evolution line chart followed by a paginated device table with toggle (All Endpoints / Live Endpoints), search, OS filters, and sorting. Columns include online indicator, username, device ID, OS icon, score, IP, last seen, country, and city.
+The Workstations endpoint table: an evolution chart and a paginated, searchable, sortable device table with an All/Live toggle. Columns include online indicator, OS, username, score, device ID, IP, IPv6, and last seen.
 
 
 ---
 
 <div align="center">
 
-![Device Inventory](https://github.com/edamametechnologies/edamame_hub/wiki/images/05_inventory_list.png)
+![Workstations Inventory](https://github.com/edamametechnologies/edamame_hub/wiki/images/05_inventory_list.png)
 
-*Screenshot of Device Inventory*
+*Screenshot of Workstations Inventory*
 
 </div>
 
@@ -51,7 +51,7 @@ An endpoint evolution line chart followed by a paginated device table with toggl
 
 
 **Description:**
-Comprehensive device view with header (OS, IP, version, city, country, score breakdown across 5 dimensions), failed and passed security checks as scrollable lists, policy compliance status with violation reasons, event history timeline, security score line chart, and event score scatter plot.
+Comprehensive device view: header (OS, IP, version, city, country, 5-dimension score breakdown), failed and passed security checks as scrollable lists, policy compliance with violation reasons, an event timeline, a security score line chart, and an event score scatter plot.
 
 #### 📝 UI Elements & Data
 
@@ -59,8 +59,8 @@ Comprehensive device view with header (OS, IP, version, city, country, score bre
 - **5-Dimension Security Score**
   - Security score broken down into Credentials, Network, System Services, System Integrity, and Applications dimensions.
 
-- **Security Checks – Passed and Failed**
-  - Two scrollable MetricListCards showing failed checks (active threats in red) and passed checks (inactive threats in green) with click-to-navigate to security check details.
+- **Security Checks - Passed and Failed**
+  - Two scrollable cards showing failed checks (active threats, red) and passed checks (green) with click-to-navigate to security check details.
 
 
 ---
@@ -69,7 +69,7 @@ Comprehensive device view with header (OS, IP, version, city, country, score bre
 
 
 **Description:**
-Same layout as the workstation inventory but filtered for CI/CD pipeline runners. Shows CI/CD device evolution chart and a device table with All CI/CD / Live CI/CD toggle.
+Same layout as the Workstations inventory but filtered for CI/CD pipeline runners, with a CI/CD evolution chart and an All CI/CD / Live CI/CD toggle.
 
 
 ---

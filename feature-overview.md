@@ -19,7 +19,7 @@ Overview
 
 
 > **Overview**
-> The domain home page provides an at-a-glance view of the organization's security posture with real-time stat cards, score history charts, active device lists, escalation summaries, OS distribution, and device evolution trends.
+> The domain home page provides an at-a-glance view of the organization's security posture with real-time stat cards, a 7-hour score history chart, a live devices list, an engagement (escalation) summary, a devices-requiring-attention list, an OS distribution breakdown, and a device count evolution trend.
 
 ## ⚙️ Sub-Features
 
@@ -28,7 +28,7 @@ Overview
 
 
 **Description:**
-The main dashboard displays four stat cards (Total Devices, Average Score, Active Devices, Live Average Score), a 7-hour score history line chart, active devices list, escalation summary counts, devices requiring attention, OS distribution chart, and device count evolution graph.
+The main dashboard displays four stat cards (Total Devices, Average Score, Active Devices, Live Average Score), a 7-hour score history line chart, a live devices list, an engagement summary, a devices-requiring-attention table, an OS distribution chart, and a device count evolution graph.
 
 
 ---
@@ -46,14 +46,14 @@ The main dashboard displays four stat cards (Total Devices, Average Score, Activ
 #### 📝 UI Elements & Data
 
 
-- **Stat Cards – Key Metrics at a Glance**
+- **Stat Cards - Key Metrics at a Glance**
   - Four cards showing Total Devices, Average Score (all time, 0-5 star scale), Active Devices (currently online), and Live Average Score (online devices only).
 
-- **Score History – 7-Hour Trend**
-  - A Nivo line chart showing domain average security score over the past 7 hours, allowing quick detection of score drops.
+- **Score History - 7-Hour Trend**
+  - A line chart showing the domain average security score over the past 7 hours, allowing quick detection of score drops.
 
-- **Escalation Summary**
-  - Compact summary showing counts of active escalations by type: MissingSignal, InactiveDevice, OnboardingNotCompleted, PolicyViolation.
+- **Engagement Summary**
+  - A compact widget summarizing active escalations by type (e.g. Signal lost, Onboarding not completed, Policy violation) with a total active count.
 
 
 ---

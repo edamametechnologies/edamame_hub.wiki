@@ -21,7 +21,7 @@ Security Score
 
 
 > **Overview**
-> Comprehensive security score analytics with current, live, historical, and event-based views. Filter by OS and country, view top and bottom performing devices and security checks, and track score changes over time.
+> Comprehensive security score analytics with current, live, historical, and event-based views. Filter by OS and country, see best/worst devices and most failed/passed security checks, and track score changes over time.
 
 ## ⚙️ Sub-Features
 
@@ -30,7 +30,7 @@ Security Score
 
 
 **Description:**
-Global average security score (0-5 scale) with per-OS breakdown (macOS, Windows, Linux, iOS, Android) shown as progress bars. OS and country filters. Top 10 best and worst devices lists. Top 10 most failed and most passed security checks as pie charts.
+Global average security score (0-5) with a per-OS breakdown (macOS, Windows, Linux, iOS, Android) as progress bars, OS and country filters, Top 10 best and worst devices lists, and Top 10 most failed and most passed security checks as ranked horizontal bar lists.
 
 
 ---
@@ -52,7 +52,7 @@ Global average security score (0-5 scale) with per-OS breakdown (macOS, Windows,
 
 
 **Description:**
-Same layout as Current Security Score but filtered to only include devices that are currently online (within the 15-minute live window).
+Same layout as Current Security Score but filtered to only include devices currently online (within the 15-minute live window).
 
 
 ---
@@ -74,7 +74,7 @@ Same layout as Current Security Score but filtered to only include devices that 
 
 
 **Description:**
-Date range picker with resolution selector, followed by two line charts: one with OS filter toggle and one showing all OS types. Tracks domain average security score over the selected time period.
+A From/To date range selector with an Update button, followed by two line charts: the overall domain security score and a per-OS breakdown over the selected period.
 
 
 ---
@@ -96,7 +96,7 @@ Date range picker with resolution selector, followed by two line charts: one wit
 
 
 **Description:**
-Event analysis with configurable date range, score threshold, and device percentage filters. Scatter plot showing positive (green) and negative (red) security events over time. Click any event to open a drawer with full event details.
+Event analysis with a date range, a score-variation threshold, and an affected-device-percentage threshold. A scatter plot shows positive (green) and negative (red) score variations over time; click an event to open its details.
 
 
 ---

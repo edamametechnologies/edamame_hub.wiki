@@ -18,7 +18,7 @@ Map
 
 
 > **Overview**
-> Interactive geographic map showing the physical location of all monitored devices. Toggle between all devices and currently live devices. Click markers to view device details.
+> Interactive geographic map showing the physical location of all monitored devices. Toggle between all and live devices and click markers to view device details.
 
 ## ⚙️ Sub-Features
 
@@ -27,7 +27,7 @@ Map
 
 
 **Description:**
-Full-width Leaflet map with device location markers. Toggle button group to switch between All and Live devices. Marker popups show device and user information with click-to-navigate to device detail.
+Full-width Leaflet map with device location markers and an All/Live toggle. Marker popups show device and user information with click-to-navigate to the device detail.
 
 
 ---

@@ -44,7 +44,7 @@ EDAMAME Hub - Feature Documentation
 
 ### Overview
 
-**Description:** The domain home page provides an at-a-glance view of the organization's security posture with real-time stat cards, score history charts, active device lists, escalation summaries, OS distribution, and device evolution trends.
+**Description:** The domain home page provides an at-a-glance view of the organization's security posture with real-time stat cards, a 7-hour score history chart, a live devices list, an engagement (escalation) summary, a devices-requiring-attention list, an OS distribution breakdown, and a device count evolution trend.
 
 **Action:** [📖 View Details](https://github.com/edamametechnologies/edamame_hub/wiki/feature-overview)
 
@@ -52,7 +52,7 @@ EDAMAME Hub - Feature Documentation
 
 ### Onboarding
 
-**Description:** Manage the user onboarding lifecycle from invitation to completion. Track onboarding progress, invite new users, monitor who has completed setup, and toggle self-onboarding for the domain.
+**Description:** Manage the end-user onboarding lifecycle for the EDAMAME Security app, from invitation to completion. Track onboarding progress, invite users (or let them self-onboard), filter by status, and monitor who has connected.
 
 **Action:** [📖 View Details](https://github.com/edamametechnologies/edamame_hub/wiki/feature-onboarding)
 
@@ -60,7 +60,7 @@ EDAMAME Hub - Feature Documentation
 
 ### Engagement
 
-**Description:** Monitor and manage security escalations across the domain. View active alerts, dismissed items, and resolved escalations. Navigate directly to the related device, user, or policy from any escalation entry.
+**Description:** Monitor and manage security escalations across the domain. View counts by type, work the active queue (dismiss items), and review resolved escalations. Navigate directly to the related device, user, or policy from any entry.
 
 **Action:** [📖 View Details](https://github.com/edamametechnologies/edamame_hub/wiki/feature-engagement)
 
@@ -68,7 +68,7 @@ EDAMAME Hub - Feature Documentation
 
 ### Users
 
-**Description:** View and manage domain users with evolution trends, device associations, geographic information, and security scores. Toggle between all users and currently online users.
+**Description:** View and manage domain users with an evolution trend, device counts, geographic information, and security scores. Toggle between all users and currently online users.
 
 **Action:** [📖 View Details](https://github.com/edamametechnologies/edamame_hub/wiki/feature-users)
 
@@ -76,7 +76,7 @@ EDAMAME Hub - Feature Documentation
 
 ### Endpoints
 
-**Description:** Browse and manage all monitored endpoints (workstations and CI/CD runners). View device evolution over time, filter by OS, toggle between all and live devices, and drill into individual device details with security scores, threat analysis, and policy compliance.
+**Description:** Browse and manage all monitored endpoints. Workstations and CI/CD runners each have their own view with an evolution chart, OS filters, an all/live toggle, search, and sorting. Drill into a device for its security score, threat analysis, and policy compliance.
 
 **Action:** [📖 View Details](https://github.com/edamametechnologies/edamame_hub/wiki/feature-inventory)
 
@@ -84,7 +84,7 @@ EDAMAME Hub - Feature Documentation
 
 ### Security Score
 
-**Description:** Comprehensive security score analytics with current, live, historical, and event-based views. Filter by OS and country, view top and bottom performing devices and security checks, and track score changes over time.
+**Description:** Comprehensive security score analytics with current, live, historical, and event-based views. Filter by OS and country, see best/worst devices and most failed/passed security checks, and track score changes over time.
 
 **Action:** [📖 View Details](https://github.com/edamametechnologies/edamame_hub/wiki/feature-security)
 
@@ -92,7 +92,7 @@ EDAMAME Hub - Feature Documentation
 
 ### Compliance
 
-**Description:** Track compliance against industry frameworks (PCI-DSS, ISO 27001, SOC 2, CIS, HIPAA). View current and live compliance rates, historical trends, and per-device and per-check compliance rankings.
+**Description:** Track compliance against industry frameworks (e.g. PCI-DSS, ISO 27001, SOC 2, CIS, HIPAA). Pick a framework tag to see current and live compliance, historical trends, and per-device and per-check rankings.
 
 **Action:** [📖 View Details](https://github.com/edamametechnologies/edamame_hub/wiki/feature-compliance)
 
@@ -100,7 +100,7 @@ EDAMAME Hub - Feature Documentation
 
 ### Policies
 
-**Description:** Define and manage access control policies with conditional access rules, integration triggers, and device-centric compliance views. Create policies based on minimum scores, security checks, compliance tags, or group membership.
+**Description:** Define and manage access control policies with conditional access rules, integration triggers, and a device-centric compliance view. Policies can be based on minimum scores, security checks, compliance tags, or group membership.
 
 **Action:** [📖 View Details](https://github.com/edamametechnologies/edamame_hub/wiki/feature-policies)
 
@@ -108,7 +108,7 @@ EDAMAME Hub - Feature Documentation
 
 ### Security Checks
 
-**Description:** Browse the catalog of security checks and benchmarks evaluated across all devices. Filter by OS type, view pass rates, severity levels, and compliance framework tags. Drill into individual checks to see which devices pass or fail.
+**Description:** Browse the catalog of security checks and benchmarks evaluated across all devices. Filter by OS, view pass rates, severity, dimension, and compliance framework tags, and drill into a check to see which devices pass or fail.
 
 **Action:** [📖 View Details](https://github.com/edamametechnologies/edamame_hub/wiki/feature-securitychecks)
 
@@ -116,7 +116,7 @@ EDAMAME Hub - Feature Documentation
 
 ### Groups
 
-**Description:** Create and manage user groups for policy targeting. Groups allow organizing users into logical sets that can be referenced in access control policies.
+**Description:** Create and manage user groups for policy targeting. Groups organize users into logical sets that can be referenced in access control policies.
 
 **Action:** [📖 View Details](https://github.com/edamametechnologies/edamame_hub/wiki/feature-groups)
 
@@ -124,7 +124,7 @@ EDAMAME Hub - Feature Documentation
 
 ### Map
 
-**Description:** Interactive geographic map showing the physical location of all monitored devices. Toggle between all devices and currently live devices. Click markers to view device details.
+**Description:** Interactive geographic map showing the physical location of all monitored devices. Toggle between all and live devices and click markers to view device details.
 
 **Action:** [📖 View Details](https://github.com/edamametechnologies/edamame_hub/wiki/feature-map)
 
@@ -132,7 +132,7 @@ EDAMAME Hub - Feature Documentation
 
 ### Settings
 
-**Description:** Domain administration with four tabs: Members (invite, manage roles, remove members), Billing (subscription plan, upgrade/downgrade), Integrations (connect GitHub, Vanta, and other providers), and Notifications (configure alert preferences, thresholds, and delivery channels).
+**Description:** Workspace administration across four tabs: Members (invite, manage roles, remove), Billing and plans (subscription, upgrade/downgrade), Integrations (connect Vanta, GitHub), and Notifications (configure alert channels and thresholds).
 
 **Action:** [📖 View Details](https://github.com/edamametechnologies/edamame_hub/wiki/feature-settings)
 
@@ -140,7 +140,7 @@ EDAMAME Hub - Feature Documentation
 
 ### Notifications
 
-**Description:** View and manage all domain notifications. Track total, unread, and read counts. Mark notifications as read, delete them, or click to open the related resource.
+**Description:** View and manage all domain notifications. Track total, unread, and read counts, mark notifications as read, delete them, or click to open the related resource. Notifications are automatically removed 7 days after they occur.
 
 **Action:** [📖 View Details](https://github.com/edamametechnologies/edamame_hub/wiki/feature-notifications)
 
@@ -148,7 +148,7 @@ EDAMAME Hub - Feature Documentation
 
 ### GitHub Audit
 
-**Description:** Comprehensive GitHub organization audit trail. Triggered from the Integrations settings, it analyzes GitHub events for security-relevant activity including boundary changes, PAT usage, trust modifications, membership changes, and git operations.
+**Description:** Comprehensive GitHub organization audit trail. Triggered from Settings > Integrations, it analyzes GitHub events for security-relevant activity including boundary changes, PAT usage, trust modifications, membership changes, and git operations.
 
 **Action:** [📖 View Details](https://github.com/edamametechnologies/edamame_hub/wiki/feature-audit)
 
@@ -161,7 +161,7 @@ EDAMAME Hub - Feature Documentation
 
 - **Repository:** [EDAMAME Hub](https://github.com/edamametechnologies/edamame_hub)
 - **Documentation:** Auto-generated from feature definitions
-- **Last Updated:** 2026-06-10 08:47 UTC
+- **Last Updated:** 2026-06-24 15:05 UTC
 
 ---
 

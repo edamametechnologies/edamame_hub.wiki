@@ -19,7 +19,7 @@ Security Checks
 
 
 > **Overview**
-> Browse the catalog of security checks and benchmarks evaluated across all devices. Filter by OS type, view pass rates, severity levels, and compliance framework tags. Drill into individual checks to see which devices pass or fail.
+> Browse the catalog of security checks and benchmarks evaluated across all devices. Filter by OS, view pass rates, severity, dimension, and compliance framework tags, and drill into a check to see which devices pass or fail.
 
 ## ⚙️ Sub-Features
 
@@ -28,7 +28,7 @@ Security Checks
 
 
 **Description:**
-OS type filter (macOS, Windows, Linux, iOS, Android) with a DataTableV2 showing Metric name, Compatible OS types (icons), Severity (color-coded badge), Pass Rate (horizontal bar: green >=80%, orange 50-79%, red <50%), Dimension, and Tags. Server-side pagination, search, and sorting.
+An OS-type filter with a table showing each check's name, compatible OS types, severity badge, pass rate (color-coded bar: green >=80%, orange 50-79%, red <50%), dimension, and tags. Supports server-side pagination, search, and sorting.
 
 
 ---
@@ -50,7 +50,7 @@ OS type filter (macOS, Windows, Linux, iOS, Android) with a DataTableV2 showing 
 
 
 **Description:**
-Check info card with description, severity badge, and pass rate bar. Two MetricListCards side by side: Failed Devices (red accent, showing OS icon, username, device ID, score) and Passed Devices (green accent). Click any device row to navigate to device detail.
+Check info card with description, severity badge, and pass rate bar, plus two side-by-side cards: Failed Devices (red, with OS icon, username, device ID, score) and Passed Devices (green). Click a device to open its detail.
 
 ## 📋 Contents
 

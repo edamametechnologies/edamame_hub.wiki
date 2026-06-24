@@ -18,7 +18,7 @@ GitHub Audit
 
 
 > **Overview**
-> Comprehensive GitHub organization audit trail. Triggered from the Integrations settings, it analyzes GitHub events for security-relevant activity including boundary changes, PAT usage, trust modifications, membership changes, and git operations.
+> Comprehensive GitHub organization audit trail. Triggered from Settings > Integrations, it analyzes GitHub events for security-relevant activity including boundary changes, PAT usage, trust modifications, membership changes, and git operations.
 
 ## ⚙️ Sub-Features
 
@@ -27,7 +27,7 @@ GitHub Audit
 
 
 **Description:**
-Audit score as circular progress, five stat cards (Total Events, Human Events, Non-Human Events, Unique Actors, Unique IPs). Score breakdown by factor (clickable badges). Severity distribution horizontal bar with legend. Two-column layout for Top Actors and IP Addresses lists. Activity map (Leaflet) with IP geolocation markers. Category filter pills (All, Boundary, PAT, Trust, Membership, GitOps, Other). Full events table with Severity, Timestamp, Actor, Action, Category, and Repo columns.
+Audit score as a circular progress, five stat cards (Total Events, Human Events, Non-Human Events, Unique Actors, Unique IPs), a score breakdown by factor, a severity distribution bar, Top Actors and IP Addresses lists, a Leaflet activity map of IP geolocations, category filter pills (All, Boundary, PAT, Trust, Membership, GitOps, Other), and a full events table (Severity, Timestamp, Actor, Action, Category, Repo).
 
 ## 📋 Contents
 

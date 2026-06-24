@@ -8,7 +8,7 @@ Settings
 * [🔐 Settings](#-settings)
 	* [⚙️ Sub-Features](#-sub-features)
 		* [1. 🔧 Members Management](#1--members-management)
-		* [2. 🔧 Billing & Subscription](#2--billing--subscription)
+		* [2. 🔧 Billing & Plans](#2--billing--plans)
 		* [3. 🔧 Integrations](#3--integrations)
 		* [4. 🔧 Notification Preferences](#4--notification-preferences)
 	* [📋 Contents](#-contents)
@@ -21,7 +21,7 @@ Settings
 
 
 > **Overview**
-> Domain administration with four tabs: Members (invite, manage roles, remove members), Billing (subscription plan, upgrade/downgrade), Integrations (connect GitHub, Vanta, and other providers), and Notifications (configure alert preferences, thresholds, and delivery channels).
+> Workspace administration across four tabs: Members (invite, manage roles, remove), Billing and plans (subscription, upgrade/downgrade), Integrations (connect Vanta, GitHub), and Notifications (configure alert channels and thresholds).
 
 ## ⚙️ Sub-Features
 
@@ -30,7 +30,7 @@ Settings
 
 
 **Description:**
-Invitation form to add members by email. Sub-tabs for Team Members and Pending Invitations. Team Members table shows email and role with delete action. Pending Invitations table shows email and role with copy link and cancel actions. Danger Zone with domain deletion option at the bottom.
+Invite members by email (with a role dropdown), manage Team Members and Pending Invitations in sub-tabs, start a guided tutorial, and delete the workspace from the Danger Zone. Invitations currently require the invitee to already have an account.
 
 
 ---
@@ -48,20 +48,20 @@ Invitation form to add members by email. Sub-tabs for Team Members and Pending I
 
 ---
 
-### 2. 🔧 Billing & Subscription
+### 2. 🔧 Billing & Plans
 
 
 **Description:**
-Current subscription plan information and pricing plans for upgrade or downgrade options (Free, Business, Enterprise tiers).
+Shows the current plan with a manage action, a monthly/yearly billing toggle (yearly saves 20%), and Free, Business, and Enterprise plan cards with pricing, user/device limits, history retention, and support tiers.
 
 
 ---
 
 <div align="center">
 
-![Billing & Subscription](https://github.com/edamametechnologies/edamame_hub/wiki/images/12_settings_billing.png)
+![Billing & Plans](https://github.com/edamametechnologies/edamame_hub/wiki/images/12_settings_billing.png)
 
-*Screenshot of Billing & Subscription*
+*Screenshot of Billing & Plans*
 
 </div>
 
@@ -74,7 +74,7 @@ Current subscription plan information and pricing plans for upgrade or downgrade
 
 
 **Description:**
-Table of available integrations (GitHub, Vanta) with name, description, and connection status (Connected/Not Connected badge). Actions: Connect, View last audit, trigger GitHub audit with lookback selector (7/30/90/180 days), Disconnect.
+A table of available integrations (Vanta, GitHub) with description and a Connected/Not Connected status, plus a Connect action. Once GitHub is connected, audit actions (with a lookback selector) become available.
 
 
 ---
@@ -96,7 +96,7 @@ Table of available integrations (GitHub, Vanta) with name, description, and conn
 
 
 **Description:**
-Two notification buckets: Identity & Licensing (NewUser, NewDevice, LimitDomain, TriggerError) and Score & Compliance (SecurityScoreEvent, ComplianceEvent, Engagement). Each notification has toggles for center notification, email delivery (configurable scope), SMS (where supported), and threshold settings. Save button persists all changes.
+Two notification groups - Identity and Licensing (New user, New device, Workspace user limit, Conditional access error) and Score and Compliance (security score spikes, compliance ratio spikes, engagement events). Each row toggles the notification center, adds email and phone recipients, and sets thresholds; a Save button persists all changes.
 
 
 ---

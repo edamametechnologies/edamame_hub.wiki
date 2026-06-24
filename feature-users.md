@@ -19,7 +19,7 @@ Users
 
 
 > **Overview**
-> View and manage domain users with evolution trends, device associations, geographic information, and security scores. Toggle between all users and currently online users.
+> View and manage domain users with an evolution trend, device counts, geographic information, and security scores. Toggle between all users and currently online users.
 
 ## ⚙️ Sub-Features
 
@@ -28,7 +28,7 @@ Users
 
 
 **Description:**
-A user evolution line chart showing user count over time, followed by a paginated table with toggle (All Users / Live Users) showing Name, Devices count, Score (0-5 stars), Country, Last Seen, and First Seen.
+A user evolution chart followed by a paginated, sortable table (All Users / Live Users toggle) showing username, device count, score, country, last seen, and first seen.
 
 
 ---
@@ -50,7 +50,7 @@ A user evolution line chart showing user count over time, followed by a paginate
 
 
 **Description:**
-User profile header with group memberships and auto-disable status, a device list table (Device ID, OS, Score, IP, Last Seen, Country, City), and an interactive Leaflet map showing device geolocations with click-to-navigate popups.
+User profile header with group memberships and auto-disable status, a device list table (device ID, OS, score, IP, last seen, country, city), and an interactive Leaflet map showing device geolocations with click-to-navigate popups.
 
 ## 📋 Contents
 

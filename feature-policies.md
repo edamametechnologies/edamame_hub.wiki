@@ -20,7 +20,7 @@ Policies
 
 
 > **Overview**
-> Define and manage access control policies with conditional access rules, integration triggers, and device-centric compliance views. Create policies based on minimum scores, security checks, compliance tags, or group membership.
+> Define and manage access control policies with conditional access rules, integration triggers, and a device-centric compliance view. Policies can be based on minimum scores, security checks, compliance tags, or group membership.
 
 ## ⚙️ Sub-Features
 
@@ -29,7 +29,7 @@ Policies
 
 
 **Description:**
-Three-tab view with pill-style toggle buttons: Policies (policy table), Conditional Access (triggers and rules), and Devices (device-centric policy view). Header includes Create Policy and Add Conditional Access buttons. External link to Access Control Wiki.
+Three-tab view (Policies, Conditional Access, Devices). The Policies tab lists policies as cards with compliant and non-compliant device counts and the bound integration; the header offers Create Policy and Link Conditional Access, plus a link to the Access Control wiki.
 
 
 ---
@@ -73,7 +73,7 @@ Tab showing conditional access rules with associated triggers for integration en
 
 
 **Description:**
-Device-centric view showing all devices with one dynamic column per policy displaying Compliant/Non-compliant badges. Offline device rows have a subtle background highlight. Non-compliant badges show tooltip with violation reasons. CI/CD devices excluded.
+Device-centric view showing all devices with one dynamic column per policy displaying Compliant/Non-compliant badges. Offline device rows are subtly highlighted, non-compliant badges show violation reasons on hover, and CI/CD devices are excluded.
 
 
 ---

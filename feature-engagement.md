@@ -19,7 +19,7 @@ Engagement
 
 
 > **Overview**
-> Monitor and manage security escalations across the domain. View active alerts, dismissed items, and resolved escalations. Navigate directly to the related device, user, or policy from any escalation entry.
+> Monitor and manage security escalations across the domain. View counts by type, work the active queue (dismiss items), and review resolved escalations. Navigate directly to the related device, user, or policy from any entry.
 
 ## ⚙️ Sub-Features
 
@@ -28,7 +28,7 @@ Engagement
 
 
 **Description:**
-Five stat cards showing counts by type (New, MissingSignal, InactiveDevice, OnboardingNotCompleted, PolicyViolation), followed by a sortable table of active escalations with dismiss actions and direct navigation to related entities.
+Five stat cards showing counts by escalation type, followed by a table of active escalations with a dismiss action and direct navigation to the related device, user, or policy.
 
 
 ---
@@ -47,7 +47,7 @@ Five stat cards showing counts by type (New, MissingSignal, InactiveDevice, Onbo
 
 
 - **Escalation Type Cards**
-  - Five color-coded stat cards for each escalation type with live counts.
+  - Five stat cards for the escalation types (New Alerts, Signal Lost, Inactive Device, Onboarding Not Completed, Policy Violation) with live counts.
 
 
 ---
@@ -56,7 +56,7 @@ Five stat cards showing counts by type (New, MissingSignal, InactiveDevice, Onbo
 
 
 **Description:**
-Tables of dismissed escalations (with undismiss and delete actions) and resolved escalations (read-only). Dismissed items can be restored; resolved items are historical records.
+A read-only 'Resolved' table of historical escalations, plus a 'Dismissed' table (when items exist) whose entries can be restored or permanently deleted.
 
 
 ---

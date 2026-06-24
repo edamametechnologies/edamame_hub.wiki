@@ -18,7 +18,7 @@ Onboarding
 
 
 > **Overview**
-> Manage the user onboarding lifecycle from invitation to completion. Track onboarding progress, invite new users, monitor who has completed setup, and toggle self-onboarding for the domain.
+> Manage the end-user onboarding lifecycle for the EDAMAME Security app, from invitation to completion. Track onboarding progress, invite users (or let them self-onboard), filter by status, and monitor who has connected.
 
 ## ⚙️ Sub-Features
 
@@ -27,7 +27,7 @@ Onboarding
 
 
 **Description:**
-Shows onboarding statistics (user limit, total users, disabled, in-progress, completed), a user invitation form, and a table of all onboarding users with their current status (WaitingForEmailToBeSent, InvitationSent, AskedPinCode, OnboardingCompleted). Includes a warning when user limit is reached.
+Shows onboarding statistics (in progress, onboarded vs. limit, total users, disabled), an invite form with self-onboard toggle, status filter tabs, and a paginated table of users with their connection status, score, and last-seen time. Includes info and disable actions per user.
 
 
 ---
@@ -46,10 +46,10 @@ Shows onboarding statistics (user limit, total users, disabled, in-progress, com
 
 
 - **Onboarding Statistics**
-  - Summary stats showing user limit, total users, disabled count, completed count, and in-progress count.
+  - Summary stats showing in-progress count, onboarded users against the plan limit, total users, and disabled count.
 
 - **User Invitation Form**
-  - Form to invite new users by email to join the domain and begin onboarding.
+  - Form to invite end users by email to install the app and begin onboarding, with an option to enable self-onboarding without an invitation.
 
 ## 📋 Contents
 

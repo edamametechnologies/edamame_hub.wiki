@@ -19,7 +19,7 @@ Groups
 
 
 > **Overview**
-> Create and manage user groups for policy targeting. Groups allow organizing users into logical sets that can be referenced in access control policies.
+> Create and manage user groups for policy targeting. Groups organize users into logical sets that can be referenced in access control policies.
 
 ## ⚙️ Sub-Features
 
@@ -28,7 +28,7 @@ Groups
 
 
 **Description:**
-A searchable DataTableV2 with Group Name and Number of Users columns (green badge). Create Group button in the header opens a modal for group creation.
+A list of groups showing each group name and its number of users, with a Create Group action that opens a modal.
 
 
 ---
@@ -50,7 +50,7 @@ A searchable DataTableV2 with Group Name and Number of Users columns (green badg
 
 
 **Description:**
-Group info header showing group name and member count. Members table (DataTableV2) with username column. Click a row to navigate to user detail.
+Group info header showing the group name and member count, and a members table where clicking a row navigates to the user detail.
 
 ## 📋 Contents
 
