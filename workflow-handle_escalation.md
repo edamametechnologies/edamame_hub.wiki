@@ -20,7 +20,7 @@ Handle a security escalation
 ### 1. Open the Engagement page
 
 
-Open Engagement from the End-users section. The five stat cards (New Alerts, Signal Lost, Inactive Device, Onboarding Not Completed, Policy Violation) summarize open escalations by type.
+Open Engagement from the End-users section. The stat cards at the top (highlighted) summarize open escalations by type: New Alerts, Signal Lost, Inactive Device, Onboarding Not Completed, and Policy Violation.
 
 
 ---
@@ -38,7 +38,7 @@ Open Engagement from the End-users section. The five stat cards (New Alerts, Sig
 ### 2. Review the active queue
 
 
-In the 'Active' table (Username, Type, OS Type, Since), click any row to jump to the related device, user, or policy and investigate the cause.
+The 'Active' table (highlighted) lists open escalations (Username, Type, OS Type, Since). Click any row to jump to the related device, user, or policy and investigate the cause.
 
 
 ---
@@ -56,7 +56,7 @@ In the 'Active' table (Username, Type, OS Type, Since), click any row to jump to
 ### 3. Dismiss or resolve an item
 
 
-Use the dismiss action at the end of a row to clear an escalation you have addressed. Dismissed items move to the 'Dismissed' section where they can be restored; resolved escalations appear read-only under 'Resolved'.
+Use the dismiss action at the end of a row (highlighted) to clear an escalation you have addressed. Dismissed items move to the 'Dismissed' section where they can be restored; resolved escalations appear read-only under 'Resolved'.
 
 
 ---

@@ -20,7 +20,7 @@ Work the notification center
 ### 1. Open the Notification Center
 
 
-Open Notifications. The Total / Unread / Read stat cards summarize your notifications; note they are auto-removed 7 days after they occur.
+Open Notifications. The Total / Unread / Read stat cards (highlighted) summarize your notifications; note they are auto-removed 7 days after they occur.
 
 
 ---
@@ -38,7 +38,7 @@ Open Notifications. The Total / Unread / Read stat cards summarize your notifica
 ### 2. Read, open, or clear notifications
 
 
-In the 'All notifications' table, click a row to open the linked resource, use mark-as-read to clear the unread dot, or delete notifications you no longer need.
+In the 'All notifications' table (highlighted), click a row to open the linked resource, use mark-as-read to clear the unread dot, or delete notifications you no longer need.
 
 
 ---

@@ -20,7 +20,7 @@ Explore the device map
 ### 1. Open the device map
 
 
-Open Endpoints > Map. Toggle All devices / Live devices, zoom into a region, and click an OS-icon marker to open its device/user popup and navigate to the detail.
+Open Endpoints > Map. Use the All devices / Live devices toggle (highlighted) to switch datasets, zoom into a region, and click an OS-icon marker to open its device/user popup and navigate to the detail.
 
 
 ---

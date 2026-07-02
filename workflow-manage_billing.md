@@ -20,7 +20,7 @@ Review billing and plans
 ### 1. Open Settings > Billing and plans
 
 
-Open Workspace settings and select 'Billing and plans'. The Current plan banner shows your subscription with a 'Manage plan' action.
+Open Workspace settings and select 'Billing and plans'. The Current plan banner (highlighted) shows your subscription and billing period, with a 'Manage plan' action for paid plans.
 
 
 ---
@@ -38,7 +38,7 @@ Open Workspace settings and select 'Billing and plans'. The Current plan banner 
 ### 2. Compare plans
 
 
-Toggle Monthly / Yearly (yearly saves 20%) and compare the Free, Business, and Enterprise cards. Use 'Manage plan' to upgrade or downgrade when ready.
+In the plans comparison (highlighted), toggle Monthly / Yearly billing (yearly saves 20%) and compare the Free, Business, and Enterprise cards. Use each card's action to upgrade or downgrade when ready.
 
 
 ---

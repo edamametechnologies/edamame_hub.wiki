@@ -20,7 +20,7 @@ Manage dashboard team members
 ### 1. Open Settings > Members
 
 
-Open Workspace settings and select the Members tab. Note that only users who already have an account can currently be invited as members.
+Open Workspace settings and select the Members tab (highlighted). This is where you manage dashboard administrators. Note that only users who already have an account can currently be invited as members.
 
 
 ---
@@ -38,7 +38,7 @@ Open Workspace settings and select the Members tab. Note that only users who alr
 ### 2. Invite a member and pick a role
 
 
-In 'Invite new members', enter the member's email, choose a role (e.g. DomainAdmin), optionally 'Add another member', then click 'Send invitation(s)'.
+In the 'Invite new members' form (highlighted), enter the member's email, choose a role (e.g. Admin), optionally 'Add another member', then click 'Send invitation(s)'.
 
 
 ---
@@ -56,7 +56,7 @@ In 'Invite new members', enter the member's email, choose a role (e.g. DomainAdm
 ### 3. Manage members and invitations
 
 
-Use the 'Team members' and 'Pending invitations' sub-tabs to review and adjust roles. The Danger Zone at the bottom lets an owner delete the workspace.
+Use the 'Team members' and 'Pending invitations' sub-tabs (Pending invitations highlighted) to review and adjust roles. The Danger Zone at the bottom lets an owner delete the workspace.
 
 
 ---

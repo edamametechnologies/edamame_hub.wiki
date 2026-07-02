@@ -20,7 +20,7 @@ Investigate an endpoint
 ### 1. Open the Workstations inventory
 
 
-Open Endpoints > Workstations. Use search, the OS filters, and the All/Live toggle to narrow the device table (OS, Username, Score, Device ID, IP, Last Seen).
+Open Endpoints > Workstations. Use search, the OS filters, and the All/Live toggle to narrow the device table (highlighted): OS, Username, Score, Device ID, IP, Last Seen.
 
 
 ---
@@ -38,7 +38,20 @@ Open Endpoints > Workstations. Use search, the OS filters, and the All/Live togg
 ### 2. Open the device detail
 
 
-Click a device to open its detail: header (OS, IP, version, location), the 5-dimension score breakdown, failed and passed security checks, policy compliance, an event timeline, and score charts. This is a dynamic route, so it is not captured automatically.
+Click a device row to open its detail: header (OS, IP, version, location), the 5-dimension score breakdown, failed and passed security checks, policy compliance, an event timeline, and score charts.
+
+
+---
+
+<div align="center">
+
+![Open the device detail](https://github.com/edamametechnologies/edamame_hub/wiki/images/wf_investigate_device_02_open_device_detail.png)
+
+*Step 2: Open the device detail*
+
+</div>
+
+---
 
 ---
 ## 🏠 Navigation

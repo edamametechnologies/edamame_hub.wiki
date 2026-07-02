@@ -20,7 +20,7 @@ Create a user group
 ### 1. Open the Groups page
 
 
-Open End-users > Groups. Existing groups appear as cards showing the name and member count (e.g. 'admin - 2 users').
+Open End-users > Groups. Existing groups appear as cards showing the name and member count (e.g. 'admin - 2 users'). Click 'Create a group' (highlighted) to add a new one.
 
 
 ---
@@ -35,19 +35,19 @@ Open End-users > Groups. Existing groups appear as cards showing the name and me
 
 ---
 
-### 2. Open the create-group modal
+### 2. Fill in the create-group modal
 
 
-Click 'Create a group', give the group a name, add members, and confirm. The group can then be referenced when creating a policy.
+The 'Create a group' modal opens. Give the group a name, add members, and confirm. The group can then be referenced when creating a policy.
 
 
 ---
 
 <div align="center">
 
-![Open the create-group modal](https://github.com/edamametechnologies/edamame_hub/wiki/images/wf_create_group_02_open_create_group.png)
+![Fill in the create-group modal](https://github.com/edamametechnologies/edamame_hub/wiki/images/wf_create_group_02_open_create_group.png)
 
-*Step 2: Open the create-group modal*
+*Step 2: Fill in the create-group modal*
 
 </div>
 

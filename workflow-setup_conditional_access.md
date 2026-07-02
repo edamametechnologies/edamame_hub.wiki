@@ -20,7 +20,7 @@ Set up conditional access
 ### 1. Open the Conditional access tab
 
 
-On the Policies page, switch to the 'Conditional access' tab. Existing rules and their integration triggers are listed here; the 'Conditional access wiki' link explains the enforcement model.
+On the Policies page, switch to the 'Conditional access' tab (highlighted). Existing rules and their integration triggers are listed here; the 'Conditional access wiki' link explains the enforcement model.
 
 
 ---
@@ -38,7 +38,7 @@ On the Policies page, switch to the 'Conditional access' tab. Existing rules and
 ### 2. Link a conditional access rule
 
 
-Click 'Link conditional access', choose the policy and the integration to enforce it on, then confirm. Non-compliant devices will then be denied access through that integration.
+Click 'Link conditional access' (highlighted), choose the policy and the integration to enforce it on, then confirm. Non-compliant devices will then be denied access through that integration.
 
 
 ---

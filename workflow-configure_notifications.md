@@ -20,7 +20,7 @@ Configure notification preferences
 ### 1. Open Settings > Notifications
 
 
-Open Workspace settings and select the Notifications tab. Preferences are grouped into 'Identity and Licensing' and 'Score and Compliance'.
+Open Workspace settings and select the Notifications tab. Preferences are grouped into 'Identity and Licensing' (highlighted) and 'Score and Compliance'. Each row has Notification center, Email, SMS, and Threshold columns.
 
 
 ---
@@ -38,7 +38,7 @@ Open Workspace settings and select the Notifications tab. Preferences are groupe
 ### 2. Set channels and thresholds
 
 
-For each row, toggle the Notification Center, add email/phone recipients, and set a threshold (e.g. score change of 10%). Click 'Save' to persist your changes.
+For each row, toggle the Notification center, add email/phone recipients, and set a threshold (e.g. a score change of 10%). Click 'Save' (highlighted) to persist your changes.
 
 
 ---

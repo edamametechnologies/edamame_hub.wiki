@@ -20,7 +20,7 @@ Connect an integration
 ### 1. Open Settings > Integrations
 
 
-Open Workspace settings and select the Integrations tab. The table lists each integration (Vanta, GitHub) with a description and a Connected/Not Connected status.
+Open Workspace settings and select the Integrations tab. The table lists each integration with a description and a Connected/Not connected status; the Vanta row is highlighted here.
 
 
 ---
@@ -38,7 +38,7 @@ Open Workspace settings and select the Integrations tab. The table lists each in
 ### 2. Connect a provider
 
 
-Click 'Connect' on the integration you want (e.g. Vanta) and complete the provider's authorization flow. Once connected, the status badge flips to Connected and provider-specific actions become available.
+Click 'Connect' on the integration you want (e.g. the Vanta 'Connect' button, highlighted) and complete the provider's authorization flow. Once connected, the status badge flips to Connected and provider-specific actions become available.
 
 
 ---

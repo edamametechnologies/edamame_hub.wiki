@@ -20,7 +20,7 @@ Explore the security score
 ### 1. Open the Security Score page
 
 
-Open Security > Score. Read the Global Security Score card and the per-OS cards, then use the OS-type filter chips to focus on a platform.
+Open Security > Score. The Global Security Score (highlighted) is your fleet's overall score out of 5; the per-OS cards beside it break it down by platform. Use the OS-type filter chips to focus on one platform.
 
 
 ---
@@ -38,7 +38,7 @@ Open Security > Score. Read the Global Security Score card and the per-OS cards,
 ### 2. Review best/worst devices and top checks
 
 
-Scroll to the Top 10 best/worst devices and the Top 10 failed/passed security checks (each with a device count and severity badge) to prioritize remediation.
+Scroll to the Top 10 best/worst devices (highlighted) and the Top 10 failed/passed security checks (each with a device count and severity badge) to prioritize remediation.
 
 
 ---
@@ -56,7 +56,7 @@ Scroll to the Top 10 best/worst devices and the Top 10 failed/passed security ch
 ### 3. View the score history
 
 
-Open the History tab, pick a From/To range, and click Update to see the overall and per-OS score trends over the selected period.
+Open the History tab, pick a From/To range, and click Update to see the overall and per-OS score trends over the selected period (chart highlighted).
 
 
 ---

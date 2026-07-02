@@ -20,7 +20,7 @@ Review your security dashboard
 ### 1. Open the dashboard home
 
 
-Open the Overview home page. Read the four stat cards (Total Devices, Average Score, Active Devices, Live Avg Score) and the 7-hour Global Security Score chart to gauge current posture.
+Open the Overview home page. Start with the stat cards row (highlighted): Total Devices, Average Score, Active Devices, and Live Avg Score. The 7-hour Global Security Score chart below tracks recent posture.
 
 
 ---
@@ -38,7 +38,7 @@ Open the Overview home page. Read the four stat cards (Total Devices, Average Sc
 ### 2. Spot devices requiring attention
 
 
-Scroll to the 'Devices requiring attention' panel; low-score rows carry a red accent. Click a device row to open its detail, or check the Engagement widget for active escalations.
+Scroll to the 'Devices requiring attention' panel (highlighted); low-score rows carry a red accent. Click a device row to open its detail, or check the Engagement widget for active escalations.
 
 
 ---

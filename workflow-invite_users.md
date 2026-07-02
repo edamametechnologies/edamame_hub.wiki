@@ -20,7 +20,7 @@ Invite and onboard end users
 ### 1. Open the Onboarding page
 
 
-Open the Onboarding page from the End-users section of the sidebar. The top of the page shows onboarding statistics (in progress, onboarded users vs. plan limit, total users, disabled users).
+Open the Onboarding page from the End-users section of the sidebar. The stat cards at the top (highlighted) track onboarding progress: in progress, onboarded users vs. plan limit, total users, and disabled users.
 
 
 ---
@@ -38,7 +38,7 @@ Open the Onboarding page from the End-users section of the sidebar. The top of t
 ### 2. Choose invitation or self-onboarding
 
 
-In the 'Invite users to install the app' card, use the self-onboard toggle if you want users to onboard themselves without an explicit invitation.
+In the 'Invite users to install the app' card (highlighted), the self-onboard toggle lets users onboard themselves without an explicit invitation. Leave it off to invite users by email in the next step.
 
 
 ---
@@ -56,7 +56,7 @@ In the 'Invite users to install the app' card, use the self-onboard toggle if yo
 ### 3. Enter emails and send invitations
 
 
-Type one or more email addresses (comma-separated) into the invite field. Each user receives an email to install the app. Review the entry, then click 'Add Users' to send the invitations.
+Type one or more usernames/emails (comma-separated) into the invite field. Each user receives an email to install the app. Review the entry, then click 'Add Users' (highlighted) to send the invitations.
 
 
 ---

@@ -20,7 +20,7 @@ Find and investigate a user
 ### 1. Open the Users list
 
 
-Open the Users page. Use the search box and the sortable columns (Score, Number of Devices, Country, Last Seen) to find the user you are looking for, or toggle All users / Live users.
+Open the Users page. Use the search box (highlighted) and the sortable columns (Score, Number of Devices, Country, Last Seen) to find the user you are looking for, or toggle All users / Live users.
 
 
 ---
@@ -38,7 +38,20 @@ Open the Users page. Use the search box and the sortable columns (Score, Number 
 ### 2. Open the user profile
 
 
-Click a user to open their profile: group memberships, auto-disable status, a device list, and an interactive map of device locations. This is a dynamic route, so it is not captured automatically.
+Click a user row to open their profile: group memberships, auto-disable status, a device list, and an interactive map of device locations.
+
+
+---
+
+<div align="center">
+
+![Open the user profile](https://github.com/edamametechnologies/edamame_hub/wiki/images/wf_investigate_user_02_open_user_detail.png)
+
+*Step 2: Open the user profile*
+
+</div>
+
+---
 
 ---
 ## 🏠 Navigation

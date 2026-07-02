@@ -20,7 +20,7 @@ Check compliance against a framework
 ### 1. Open the Compliance page
 
 
-Open the Compliance page from the Security section of the sidebar. Before a framework is selected, the page prompts you to choose a tag.
+Open the Compliance page from the Security section of the sidebar. Before a framework is selected the page is empty and prompts you to choose one. Click the framework selector at the top (highlighted) to get started.
 
 
 ---
@@ -35,19 +35,19 @@ Open the Compliance page from the Security section of the sidebar. Before a fram
 
 ---
 
-### 2. Select a compliance framework
+### 2. Pick a framework from the dropdown
 
 
-Open the framework selector ('Select a tag to check its compliance ratio...') and pick the framework you want to measure against.
+The framework selector opens as a dropdown listing every framework available in your workspace (in the demo: ISO 27001, NIST 800-53, PCI-DSS, and SOC 2). Click the framework you want to measure your fleet against.
 
 
 ---
 
 <div align="center">
 
-![Select a compliance framework](https://github.com/edamametechnologies/edamame_hub/wiki/images/wf_check_compliance_02_open_framework_dropdown.png)
+![Pick a framework from the dropdown](https://github.com/edamametechnologies/edamame_hub/wiki/images/wf_check_compliance_02_open_framework_dropdown.png)
 
-*Step 2: Select a compliance framework*
+*Step 2: Pick a framework from the dropdown*
 
 </div>
 
@@ -56,7 +56,7 @@ Open the framework selector ('Select a tag to check its compliance ratio...') an
 ### 3. Review the compliance breakdown
 
 
-Once a framework is selected, the page shows the global compliance rate, a per-OS breakdown, best/worst devices, and the most failed/passed compliance checks. Use the All devices / Live devices / History tabs to switch views.
+With a framework selected (here ISO 27001), the page fills in: the global compliance ratio (highlighted), a per-OS breakdown, the top 10 best and worst devices, and the top 10 failed and passed compliance checks. Use the All devices / Live devices / History tabs to switch views.
 
 
 ---

@@ -20,7 +20,7 @@ Investigate a security check
 ### 1. Open the Security Checks catalog
 
 
-Open Security > Checks. Use the OS filter and search, then read each row's severity, %Passed bar, dimension, and tags (e.g. AI Agent Posture, CIS Benchmark Level 1).
+Open Security > Checks. Use the OS filter and search, then read each row of the catalog (highlighted): severity, %Passed bar, dimension, and tags (e.g. AI Agent Posture, CIS Benchmark Level 1).
 
 
 ---
@@ -38,7 +38,20 @@ Open Security > Checks. Use the OS filter and search, then read each row's sever
 ### 2. Open a check detail
 
 
-Click a check to open its detail: description, severity, pass-rate bar, and two lists of failed (red) and passed (green) devices. Click a device to open its detail. Dynamic route, not captured automatically.
+Click a check row to open its detail: description, severity, pass-rate bar, and two lists of failed (red) and passed (green) devices. From there you can click a device to open its detail.
+
+
+---
+
+<div align="center">
+
+![Open a check detail](https://github.com/edamametechnologies/edamame_hub/wiki/images/wf_investigate_security_check_02_open_check_detail.png)
+
+*Step 2: Open a check detail*
+
+</div>
+
+---
 
 ---
 ## 🏠 Navigation
