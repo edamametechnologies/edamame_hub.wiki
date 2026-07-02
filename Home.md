@@ -43,7 +43,7 @@ EDAMAME Hub - Feature Documentation
 > Step-by-step guides for common tasks.
 
 1. [Invite and onboard end users](https://github.com/edamametechnologies/edamame_hub/wiki/workflow-invite_users)
-2. [Create an access control policy](https://github.com/edamametechnologies/edamame_hub/wiki/workflow-create_policy)
+2. [Create a policy](https://github.com/edamametechnologies/edamame_hub/wiki/workflow-create_policy)
 3. [Check compliance against a framework](https://github.com/edamametechnologies/edamame_hub/wiki/workflow-check_compliance)
 4. [Run a GitHub organization audit](https://github.com/edamametechnologies/edamame_hub/wiki/workflow-run_github_audit)
 5. [Review your security dashboard](https://github.com/edamametechnologies/edamame_hub/wiki/workflow-review_dashboard)
@@ -184,7 +184,7 @@ EDAMAME Hub - Feature Documentation
 
 - **Repository:** [EDAMAME Hub](https://github.com/edamametechnologies/edamame_hub)
 - **Documentation:** Auto-generated from feature definitions
-- **Last Updated:** 2026-07-02 12:12 UTC
+- **Last Updated:** 2026-07-02 14:05 UTC
 
 ---
 

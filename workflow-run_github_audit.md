@@ -20,7 +20,7 @@ Run a GitHub organization audit
 ### 1. Open Settings > Integrations
 
 
-Open Settings and select the Integrations tab. You will see a table of available integrations, including GitHub ('Audit your GitHub organization activity and security events.') with a 'Connect' button.
+Open Settings and select the Integrations tab. You will see a table of available integrations, including GitHub ('Audit your GitHub organization activity and security events.') with a 'Connect' button (highlighted).
 
 
 ---
@@ -38,7 +38,7 @@ Open Settings and select the Integrations tab. You will see a table of available
 ### 2. Connect GitHub
 
 
-Click 'Connect' on the GitHub row. In production this opens GitHub's app authorization in a new tab; in the demo workspace the connection is simulated. Once connected, an 'Audit' button appears on the GitHub row.
+Click 'Connect' on the GitHub row. In production this opens GitHub's app authorization; in the demo workspace clicking Connect instantly connects GitHub (no GitHub login required). Once connected, an 'Audit' button (highlighted) appears on the GitHub row.
 
 
 ---
@@ -56,7 +56,7 @@ Click 'Connect' on the GitHub row. In production this opens GitHub's app authori
 ### 3. Open the Audit menu and start
 
 
-Click the 'Audit' button on the GitHub row to open the popover, pick a lookback window (7, 30, 90, or 180 days), then click 'Start audit'. The audit runs and opens the results page.
+Click the 'Audit' button on the GitHub row to open the popover, pick a lookback window (7, 30, 90, or 180 days), then click 'Start audit' (highlighted). The audit runs and opens the results page.
 
 
 ---

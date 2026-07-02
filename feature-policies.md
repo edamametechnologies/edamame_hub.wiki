@@ -92,7 +92,7 @@ Device-centric view showing all devices with one dynamic column per policy displ
 ## 📚 Workflows
 
 
-- [Create an access control policy](https://github.com/edamametechnologies/edamame_hub/wiki/workflow-create_policy)
+- [Create a policy](https://github.com/edamametechnologies/edamame_hub/wiki/workflow-create_policy)
 - [Set up conditional access](https://github.com/edamametechnologies/edamame_hub/wiki/workflow-setup_conditional_access)
 
 ## 📋 Contents

@@ -1,12 +1,12 @@
 
-Create an access control policy
-===============================
+Create a policy
+===============
 
 ---
 
 ![Workflow](https://img.shields.io/badge/Workflow-create_policy-purple)
 
-# 📚 Create an access control policy
+# 📚 Create a policy
 
 
 > **Overview**
@@ -20,7 +20,7 @@ Create an access control policy
 ### 1. Open the Policies page
 
 
-Open the Policies page from the Security section of the sidebar. The Policies tab lists existing policies as cards with compliant and non-compliant device counts.
+Open the Policies page from the Security section of the sidebar. The Policies tab lists existing policies as cards with compliant and non-compliant device counts. Click 'Create a policy' (highlighted) to start.
 
 
 ---
@@ -35,19 +35,19 @@ Open the Policies page from the Security section of the sidebar. The Policies ta
 
 ---
 
-### 2. Open the policy creation form
+### 2. Fill in the policy creation form
 
 
-Click 'Create a policy' to open the policy creation form. Give the policy a name, choose its criteria (minimum score, security check, compliance tag, or group), and optionally bind an integration trigger. Click the final create/save button to persist it.
+The 'Create a policy' modal opens. Give the policy a name, choose its criteria (minimum score, security check, compliance tag, or group), and optionally bind an integration trigger. Click the final create/save button to persist it.
 
 
 ---
 
 <div align="center">
 
-![Open the policy creation form](https://github.com/edamametechnologies/edamame_hub/wiki/images/wf_create_policy_02_open_create_form.png)
+![Fill in the policy creation form](https://github.com/edamametechnologies/edamame_hub/wiki/images/wf_create_policy_02_open_create_form.png)
 
-*Step 2: Open the policy creation form*
+*Step 2: Fill in the policy creation form*
 
 </div>
 
