@@ -10,6 +10,7 @@ Compliance
 		* [1. 🔧 Current Compliance](#1--current-compliance)
 		* [2. 🔧 Live Compliance](#2--live-compliance)
 		* [3. 🔧 Compliance History](#3--compliance-history)
+	* [📚 Workflows](#-workflows)
 	* [📋 Contents](#-contents)
 
 ---
@@ -87,6 +88,11 @@ Historical compliance view: after selecting a framework tag, line charts show th
 </div>
 
 ---
+
+## 📚 Workflows
+
+
+- [Check compliance against a framework](https://github.com/edamametechnologies/edamame_hub/wiki/workflow-check_compliance)
 
 ## 📋 Contents
 

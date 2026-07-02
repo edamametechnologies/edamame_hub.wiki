@@ -10,6 +10,7 @@ Policies
 		* [1. 🔧 Policies List](#1--policies-list)
 		* [2. 🔧 Conditional Access Rules](#2--conditional-access-rules)
 		* [3. 🔧 Device Policy Compliance](#3--device-policy-compliance)
+	* [📚 Workflows](#-workflows)
 	* [📋 Contents](#-contents)
 
 ---
@@ -87,6 +88,12 @@ Device-centric view showing all devices with one dynamic column per policy displ
 </div>
 
 ---
+
+## 📚 Workflows
+
+
+- [Create an access control policy](https://github.com/edamametechnologies/edamame_hub/wiki/workflow-create_policy)
+- [Set up conditional access](https://github.com/edamametechnologies/edamame_hub/wiki/workflow-setup_conditional_access)
 
 ## 📋 Contents
 

@@ -9,6 +9,7 @@ Engagement
 	* [⚙️ Sub-Features](#-sub-features)
 		* [1. 🔧 Active Escalations](#1--active-escalations)
 		* [2. 🔧 Dismissed & Resolved Escalations](#2--dismissed--resolved-escalations)
+	* [📚 Workflows](#-workflows)
 	* [📋 Contents](#-contents)
 
 ---
@@ -70,6 +71,11 @@ A read-only 'Resolved' table of historical escalations, plus a 'Dismissed' table
 </div>
 
 ---
+
+## 📚 Workflows
+
+
+- [Handle a security escalation](https://github.com/edamametechnologies/edamame_hub/wiki/workflow-handle_escalation)
 
 ## 📋 Contents
 

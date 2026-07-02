@@ -9,6 +9,7 @@ Overview
 	* [⚙️ Sub-Features](#-sub-features)
 		* [1. 🔧 Dashboard Overview](#1--dashboard-overview)
 		* [2. 🔧 Devices Requiring Attention](#2--devices-requiring-attention)
+	* [📚 Workflows](#-workflows)
 	* [📋 Contents](#-contents)
 
 ---
@@ -76,6 +77,11 @@ A dedicated list highlighting devices with policy violations or low security sco
 </div>
 
 ---
+
+## 📚 Workflows
+
+
+- [Review your security dashboard](https://github.com/edamametechnologies/edamame_hub/wiki/workflow-review_dashboard)
 
 ## 📋 Contents
 

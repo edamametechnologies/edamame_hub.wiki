@@ -9,6 +9,7 @@ Groups
 	* [⚙️ Sub-Features](#-sub-features)
 		* [1. 🔧 Groups List](#1--groups-list)
 		* [2. 🔧 Group Detail](#2--group-detail)
+	* [📚 Workflows](#-workflows)
 	* [📋 Contents](#-contents)
 
 ---
@@ -51,6 +52,11 @@ A list of groups showing each group name and its number of users, with a Create 
 
 **Description:**
 Group info header showing the group name and member count, and a members table where clicking a row navigates to the user detail.
+
+## 📚 Workflows
+
+
+- [Create a user group](https://github.com/edamametechnologies/edamame_hub/wiki/workflow-create_group)
 
 ## 📋 Contents
 

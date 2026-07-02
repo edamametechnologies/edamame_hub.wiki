@@ -9,6 +9,7 @@ Users
 	* [⚙️ Sub-Features](#-sub-features)
 		* [1. 🔧 User List](#1--user-list)
 		* [2. 🔧 User Detail](#2--user-detail)
+	* [📚 Workflows](#-workflows)
 	* [📋 Contents](#-contents)
 
 ---
@@ -51,6 +52,11 @@ A user evolution chart followed by a paginated, sortable table (All Users / Live
 
 **Description:**
 User profile header with group memberships and auto-disable status, a device list table (device ID, OS, score, IP, last seen, country, city), and an interactive Leaflet map showing device geolocations with click-to-navigate popups.
+
+## 📚 Workflows
+
+
+- [Find and investigate a user](https://github.com/edamametechnologies/edamame_hub/wiki/workflow-investigate_user)
 
 ## 📋 Contents
 

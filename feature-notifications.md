@@ -8,6 +8,7 @@ Notifications
 * [🔐 Notifications](#-notifications)
 	* [⚙️ Sub-Features](#-sub-features)
 		* [1. 🔧 Notification Center](#1--notification-center)
+	* [📚 Workflows](#-workflows)
 	* [📋 Contents](#-contents)
 
 ---
@@ -41,6 +42,11 @@ Three stat cards (Total, Unread, Read) and a paginated table of notifications (T
 </div>
 
 ---
+
+## 📚 Workflows
+
+
+- [Work the notification center](https://github.com/edamametechnologies/edamame_hub/wiki/workflow-manage_notifications)
 
 ## 📋 Contents
 

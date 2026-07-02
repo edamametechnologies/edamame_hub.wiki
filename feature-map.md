@@ -8,6 +8,7 @@ Map
 * [🔐 Map](#-map)
 	* [⚙️ Sub-Features](#-sub-features)
 		* [1. 🔧 Device Map](#1--device-map)
+	* [📚 Workflows](#-workflows)
 	* [📋 Contents](#-contents)
 
 ---
@@ -41,6 +42,11 @@ Full-width Leaflet map with device location markers and an All/Live toggle. Mark
 </div>
 
 ---
+
+## 📚 Workflows
+
+
+- [Explore the device map](https://github.com/edamametechnologies/edamame_hub/wiki/workflow-explore_device_map)
 
 ## 📋 Contents
 

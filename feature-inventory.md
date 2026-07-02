@@ -10,6 +10,7 @@ Endpoints
 		* [1. 🔧 Workstations Inventory](#1--workstations-inventory)
 		* [2. 🔧 Device Detail](#2--device-detail)
 		* [3. 🔧 CI/CD Inventory](#3--cicd-inventory)
+	* [📚 Workflows](#-workflows)
 	* [📋 Contents](#-contents)
 
 ---
@@ -83,6 +84,11 @@ Same layout as the Workstations inventory but filtered for CI/CD pipeline runner
 </div>
 
 ---
+
+## 📚 Workflows
+
+
+- [Investigate an endpoint](https://github.com/edamametechnologies/edamame_hub/wiki/workflow-investigate_device)
 
 ## 📋 Contents
 

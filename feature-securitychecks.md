@@ -9,6 +9,7 @@ Security Checks
 	* [⚙️ Sub-Features](#-sub-features)
 		* [1. 🔧 Security Checks Catalog](#1--security-checks-catalog)
 		* [2. 🔧 Security Check Detail](#2--security-check-detail)
+	* [📚 Workflows](#-workflows)
 	* [📋 Contents](#-contents)
 
 ---
@@ -51,6 +52,11 @@ An OS-type filter with a table showing each check's name, compatible OS types, s
 
 **Description:**
 Check info card with description, severity badge, and pass rate bar, plus two side-by-side cards: Failed Devices (red, with OS icon, username, device ID, score) and Passed Devices (green). Click a device to open its detail.
+
+## 📚 Workflows
+
+
+- [Investigate a security check](https://github.com/edamametechnologies/edamame_hub/wiki/workflow-investigate_security_check)
 
 ## 📋 Contents
 

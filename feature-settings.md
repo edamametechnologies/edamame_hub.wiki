@@ -11,6 +11,7 @@ Settings
 		* [2. 🔧 Billing & Plans](#2--billing--plans)
 		* [3. 🔧 Integrations](#3--integrations)
 		* [4. 🔧 Notification Preferences](#4--notification-preferences)
+	* [📚 Workflows](#-workflows)
 	* [📋 Contents](#-contents)
 
 ---
@@ -110,6 +111,14 @@ Two notification groups - Identity and Licensing (New user, New device, Workspac
 </div>
 
 ---
+
+## 📚 Workflows
+
+
+- [Manage dashboard team members](https://github.com/edamametechnologies/edamame_hub/wiki/workflow-manage_team_members)
+- [Connect an integration](https://github.com/edamametechnologies/edamame_hub/wiki/workflow-connect_integration)
+- [Review billing and plans](https://github.com/edamametechnologies/edamame_hub/wiki/workflow-manage_billing)
+- [Configure notification preferences](https://github.com/edamametechnologies/edamame_hub/wiki/workflow-configure_notifications)
 
 ## 📋 Contents
 

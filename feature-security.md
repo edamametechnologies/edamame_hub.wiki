@@ -11,6 +11,7 @@ Security Score
 		* [2. 🔧 Live Security Score](#2--live-security-score)
 		* [3. 🔧 Security Score History](#3--security-score-history)
 		* [4. 🔧 Security Events](#4--security-events)
+	* [📚 Workflows](#-workflows)
 	* [📋 Contents](#-contents)
 
 ---
@@ -110,6 +111,11 @@ Event analysis with a date range, a score-variation threshold, and an affected-d
 </div>
 
 ---
+
+## 📚 Workflows
+
+
+- [Explore the security score](https://github.com/edamametechnologies/edamame_hub/wiki/workflow-explore_security_score)
 
 ## 📋 Contents
 

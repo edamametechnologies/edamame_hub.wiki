@@ -38,6 +38,29 @@ EDAMAME Hub - Feature Documentation
 13. [Notifications](https://github.com/edamametechnologies/edamame_hub/wiki/feature-notifications)
 14. [GitHub Audit](https://github.com/edamametechnologies/edamame_hub/wiki/feature-audit)
 
+## 📚 Workflows
+
+> Step-by-step guides for common tasks.
+
+1. [Invite and onboard end users](https://github.com/edamametechnologies/edamame_hub/wiki/workflow-invite_users)
+2. [Create an access control policy](https://github.com/edamametechnologies/edamame_hub/wiki/workflow-create_policy)
+3. [Check compliance against a framework](https://github.com/edamametechnologies/edamame_hub/wiki/workflow-check_compliance)
+4. [Run a GitHub organization audit](https://github.com/edamametechnologies/edamame_hub/wiki/workflow-run_github_audit)
+5. [Review your security dashboard](https://github.com/edamametechnologies/edamame_hub/wiki/workflow-review_dashboard)
+6. [Handle a security escalation](https://github.com/edamametechnologies/edamame_hub/wiki/workflow-handle_escalation)
+7. [Find and investigate a user](https://github.com/edamametechnologies/edamame_hub/wiki/workflow-investigate_user)
+8. [Investigate an endpoint](https://github.com/edamametechnologies/edamame_hub/wiki/workflow-investigate_device)
+9. [Explore the security score](https://github.com/edamametechnologies/edamame_hub/wiki/workflow-explore_security_score)
+10. [Investigate a security check](https://github.com/edamametechnologies/edamame_hub/wiki/workflow-investigate_security_check)
+11. [Set up conditional access](https://github.com/edamametechnologies/edamame_hub/wiki/workflow-setup_conditional_access)
+12. [Create a user group](https://github.com/edamametechnologies/edamame_hub/wiki/workflow-create_group)
+13. [Explore the device map](https://github.com/edamametechnologies/edamame_hub/wiki/workflow-explore_device_map)
+14. [Manage dashboard team members](https://github.com/edamametechnologies/edamame_hub/wiki/workflow-manage_team_members)
+15. [Connect an integration](https://github.com/edamametechnologies/edamame_hub/wiki/workflow-connect_integration)
+16. [Review billing and plans](https://github.com/edamametechnologies/edamame_hub/wiki/workflow-manage_billing)
+17. [Configure notification preferences](https://github.com/edamametechnologies/edamame_hub/wiki/workflow-configure_notifications)
+18. [Work the notification center](https://github.com/edamametechnologies/edamame_hub/wiki/workflow-manage_notifications)
+
 ---
 
 ## 📋 Feature Details
@@ -161,7 +184,7 @@ EDAMAME Hub - Feature Documentation
 
 - **Repository:** [EDAMAME Hub](https://github.com/edamametechnologies/edamame_hub)
 - **Documentation:** Auto-generated from feature definitions
-- **Last Updated:** 2026-07-01 14:40 UTC
+- **Last Updated:** 2026-07-02 12:12 UTC
 
 ---
 

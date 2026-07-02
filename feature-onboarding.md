@@ -8,6 +8,7 @@ Onboarding
 * [🔐 Onboarding](#-onboarding)
 	* [⚙️ Sub-Features](#-sub-features)
 		* [1. 🔧 Onboarding Management](#1--onboarding-management)
+	* [📚 Workflows](#-workflows)
 	* [📋 Contents](#-contents)
 
 ---
@@ -50,6 +51,11 @@ Shows onboarding statistics (in progress, onboarded vs. limit, total users, disa
 
 - **User Invitation Form**
   - Form to invite end users by email to install the app and begin onboarding, with an option to enable self-onboarding without an invitation.
+
+## 📚 Workflows
+
+
+- [Invite and onboard end users](https://github.com/edamametechnologies/edamame_hub/wiki/workflow-invite_users)
 
 ## 📋 Contents
 

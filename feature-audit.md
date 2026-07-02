@@ -8,6 +8,7 @@ GitHub Audit
 * [🔐 GitHub Audit](#-github-audit)
 	* [⚙️ Sub-Features](#-sub-features)
 		* [1. 🔧 Audit Results](#1--audit-results)
+	* [📚 Workflows](#-workflows)
 	* [📋 Contents](#-contents)
 
 ---
@@ -28,6 +29,11 @@ GitHub Audit
 
 **Description:**
 Audit score as a circular progress, five stat cards (Total Events, Human Events, Non-Human Events, Unique Actors, Unique IPs), a score breakdown by factor, a severity distribution bar, Top Actors and IP Addresses lists, a Leaflet activity map of IP geolocations, category filter pills (All, Boundary, PAT, Trust, Membership, GitOps, Other), and a full events table (Severity, Timestamp, Actor, Action, Category, Repo).
+
+## 📚 Workflows
+
+
+- [Run a GitHub organization audit](https://github.com/edamametechnologies/edamame_hub/wiki/workflow-run_github_audit)
 
 ## 📋 Contents
 
