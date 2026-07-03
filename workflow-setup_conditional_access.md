@@ -40,6 +40,19 @@ On the Policies page, switch to the 'Conditional access' tab. It lists your exis
 
 The 'Create conditional access' modal opens. First pick a 'Conditional access type' - available types are Github, Gitlab, Azure, Google, Fortigate, Netbird, Tailscale, and Custom (shown here with Github selected). Each type then reveals the credential fields it needs (for Github: an access token and organization name). Give it a name, fill the required secrets/variables, then submit ('Test and create conditional access', or 'Create conditional access' for Fortigate/Custom). The exact credentials for every integration are documented in the Access control wiki.
 
+
+---
+
+<div align="center">
+
+![Create the integration: pick a type and enter credentials](https://github.com/edamametechnologies/edamame_hub/wiki/images/wf_setup_conditional_access_02_create_conditional_access.png)
+
+*Step 2: Create the integration: pick a type and enter credentials*
+
+</div>
+
+---
+
 ### 3. Open a policy to link the integration to
 
 
