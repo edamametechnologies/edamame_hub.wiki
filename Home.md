@@ -184,7 +184,7 @@ EDAMAME Hub - Feature Documentation
 
 - **Repository:** [EDAMAME Hub](https://github.com/edamametechnologies/edamame_hub)
 - **Documentation:** Auto-generated from feature definitions
-- **Last Updated:** 2026-07-13 05:21 UTC
+- **Last Updated:** 2026-07-20 05:25 UTC
 
 ---
 
