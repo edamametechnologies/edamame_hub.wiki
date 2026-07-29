@@ -52,7 +52,7 @@ Three-tab view (Policies, Conditional Access, Devices). The Policies tab lists p
 
 
 **Description:**
-Tab showing conditional access rules with associated triggers for integration enforcement (GitHub, Azure, Google, GitLab, Fortigate, NetBird, Tailscale, Custom).
+Tab showing conditional access rules with associated triggers for integration enforcement (GitHub, Azure, Google, GitLab, Fortigate, NetBird, Tailscale, Netskope, Custom). For Netskope, EDAMAME applies or removes a device tag from the device's policy result; the customer's Netskope Device Classification and Real-time Policy enforce access.
 
 
 ---

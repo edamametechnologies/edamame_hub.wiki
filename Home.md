@@ -155,7 +155,7 @@ EDAMAME Hub - Feature Documentation
 
 ### Settings
 
-**Description:** Workspace administration across four tabs: Members (invite, manage roles, remove), Billing and plans (subscription, upgrade/downgrade), Integrations (connect Vanta, GitHub), and Notifications (configure alert channels and thresholds).
+**Description:** Workspace administration across four tabs: Members (invite, manage roles, remove), Billing and plans (subscription, upgrade/downgrade), Integrations (connect Vanta and GitHub), and Notifications (configure alert channels and thresholds). Netskope is a shipped conditional-access trigger configured from Policies rather than this Integrations tab.
 
 **Action:** [📖 View Details](https://github.com/edamametechnologies/edamame_hub/wiki/feature-settings)
 
@@ -184,7 +184,7 @@ EDAMAME Hub - Feature Documentation
 
 - **Repository:** [EDAMAME Hub](https://github.com/edamametechnologies/edamame_hub)
 - **Documentation:** Auto-generated from feature definitions
-- **Last Updated:** 2026-07-27 05:28 UTC
+- **Last Updated:** 2026-07-29 12:37 UTC
 
 ---
 

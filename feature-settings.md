@@ -22,7 +22,7 @@ Settings
 
 
 > **Overview**
-> Workspace administration across four tabs: Members (invite, manage roles, remove), Billing and plans (subscription, upgrade/downgrade), Integrations (connect Vanta, GitHub), and Notifications (configure alert channels and thresholds).
+> Workspace administration across four tabs: Members (invite, manage roles, remove), Billing and plans (subscription, upgrade/downgrade), Integrations (connect Vanta and GitHub), and Notifications (configure alert channels and thresholds). Netskope is a shipped conditional-access trigger configured from Policies rather than this Integrations tab.
 
 ## ⚙️ Sub-Features
 
@@ -75,7 +75,7 @@ Shows the current plan with a manage action, a monthly/yearly billing toggle (ye
 
 
 **Description:**
-A table of available integrations (Vanta, GitHub) with description and a Connected/Not Connected status, plus a Connect action. Once GitHub is connected, audit actions (with a lookback selector) become available.
+A table of Settings integrations (Vanta, GitHub) with description and a Connected/Not Connected status, plus a Connect action. Once GitHub is connected, audit actions (with a lookback selector) become available. Netskope is configured separately as a conditional-access trigger under Policies: EDAMAME manages the device tag, while the customer's Netskope policy enforces access.
 
 
 ---
