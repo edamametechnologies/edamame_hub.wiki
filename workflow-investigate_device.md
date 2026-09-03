@@ -53,6 +53,24 @@ Click a device row to open its detail: header (OS, IP, version, location), the 5
 
 ---
 
+### 3. Review the device's AI posture
+
+
+Scroll to the 'AI posture' card (highlighted). Per observed agent it shows the sandbox state, host amplifiers, whether the agent is observed and covered by a governance harness, and its MCP servers with their transport and authentication. Each failing AI check lists its causes with an inline Accept action that authors an AI governance allowlist entry for that cause.
+
+
+---
+
+<div align="center">
+
+![Review the device's AI posture](https://github.com/edamametechnologies/edamame_hub/wiki/images/wf_investigate_device_03_review_ai_posture.png)
+
+*Step 3: Review the device's AI posture*
+
+</div>
+
+---
+
 ---
 ## 🏠 Navigation
 

@@ -33,11 +33,37 @@ Read the fleet's AI posture and triage it: find the recurring cause behind a che
 
 ---
 
+<div align="center">
+
+![AI Governance Overview](https://github.com/edamametechnologies/edamame_hub/wiki/images/07b_aigovernance_overview.png)
+
+*Screenshot of AI Governance Overview*
+
+</div>
+
+---
+
+
+---
+
 ### 2. 🔧 AI Governance Allowlists
 
 
 **Description:**
 Manage the domain-level AI governance allowlists, separate from the network exceptions in Policies. Write rules ahead of a rollout, scope them to a group or a device, give them an expiry, and tick 'Restrict what is allowed to exist' to turn an audit-only list into one that reports unlisted agents or MCP servers as not permitted.
+
+
+---
+
+<div align="center">
+
+![AI Governance Allowlists](https://github.com/edamametechnologies/edamame_hub/wiki/images/07b_aigovernance_allowlists.png)
+
+*Screenshot of AI Governance Allowlists*
+
+</div>
+
+---
 
 ## 📋 Contents
 
