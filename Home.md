@@ -10,7 +10,7 @@ EDAMAME Hub - Feature Documentation
 ## Feature Documentation
 
 ![EDAMAME](https://img.shields.io/badge/EDAMAME-Hub-blue?style=for-the-badge)
-![Features](https://img.shields.io/badge/Features-14-green?style=for-the-badge)
+![Features](https://img.shields.io/badge/Features-15-green?style=for-the-badge)
 
 </div>
 
@@ -30,13 +30,14 @@ EDAMAME Hub - Feature Documentation
 5. [Endpoints](https://github.com/edamametechnologies/edamame_hub/wiki/feature-inventory)
 6. [Security Score](https://github.com/edamametechnologies/edamame_hub/wiki/feature-security)
 7. [Compliance](https://github.com/edamametechnologies/edamame_hub/wiki/feature-compliance)
-8. [Policies](https://github.com/edamametechnologies/edamame_hub/wiki/feature-policies)
-9. [Security Checks](https://github.com/edamametechnologies/edamame_hub/wiki/feature-securitychecks)
-10. [Groups](https://github.com/edamametechnologies/edamame_hub/wiki/feature-groups)
-11. [Map](https://github.com/edamametechnologies/edamame_hub/wiki/feature-map)
-12. [Settings](https://github.com/edamametechnologies/edamame_hub/wiki/feature-settings)
-13. [Notifications](https://github.com/edamametechnologies/edamame_hub/wiki/feature-notifications)
-14. [GitHub Audit](https://github.com/edamametechnologies/edamame_hub/wiki/feature-audit)
+8. [AI Governance](https://github.com/edamametechnologies/edamame_hub/wiki/feature-aigovernance)
+9. [Policies](https://github.com/edamametechnologies/edamame_hub/wiki/feature-policies)
+10. [Security Checks](https://github.com/edamametechnologies/edamame_hub/wiki/feature-securitychecks)
+11. [Groups](https://github.com/edamametechnologies/edamame_hub/wiki/feature-groups)
+12. [Map](https://github.com/edamametechnologies/edamame_hub/wiki/feature-map)
+13. [Settings](https://github.com/edamametechnologies/edamame_hub/wiki/feature-settings)
+14. [Notifications](https://github.com/edamametechnologies/edamame_hub/wiki/feature-notifications)
+15. [GitHub Audit](https://github.com/edamametechnologies/edamame_hub/wiki/feature-audit)
 
 ## 📚 Workflows
 
@@ -121,6 +122,14 @@ EDAMAME Hub - Feature Documentation
 
 ---
 
+### AI Governance
+
+**Description:** Govern the AI agents running across your fleet from the evidence the devices report: which agents exist, whether a governance harness confines them, which MCP servers they reach, and which conditions keep failing an AI posture check. Exceptions are granted per cause, never per check: accepting a condition on one agent leaves every other cause failing, a new condition on an accepted agent fails the check again, and raw statuses are never rewritten, so score history stays truthful. Allowlists can also restrict what is allowed to exist (agents, MCP servers) and expire.
+
+**Action:** [📖 View Details](https://github.com/edamametechnologies/edamame_hub/wiki/feature-aigovernance)
+
+---
+
 ### Policies
 
 **Description:** Define and manage access control policies with conditional access rules, integration triggers, and a device-centric compliance view. Policies can be based on minimum scores, security checks, compliance tags, or group membership.
@@ -184,7 +193,7 @@ EDAMAME Hub - Feature Documentation
 
 - **Repository:** [EDAMAME Hub](https://github.com/edamametechnologies/edamame_hub)
 - **Documentation:** Auto-generated from feature definitions
-- **Last Updated:** 2026-08-31 04:24 UTC
+- **Last Updated:** 2026-09-03 14:18 UTC
 
 ---
 
