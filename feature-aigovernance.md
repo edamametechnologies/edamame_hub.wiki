@@ -8,7 +8,9 @@ AI Governance
 * [🔐 AI Governance](#-ai-governance)
 	* [⚙️ Sub-Features](#-sub-features)
 		* [1. 🔧 AI Governance Overview](#1--ai-governance-overview)
-		* [2. 🔧 AI Governance Allowlists](#2--ai-governance-allowlists)
+		* [2. 🔧 AI Governance Devices](#2--ai-governance-devices)
+		* [3. 🔧 AI Governance Inventory](#3--ai-governance-inventory)
+		* [4. 🔧 AI Governance Allowlists](#4--ai-governance-allowlists)
 	* [📋 Contents](#-contents)
 
 ---
@@ -46,7 +48,51 @@ Read the fleet's AI posture and triage it: find the recurring cause behind a che
 
 ---
 
-### 2. 🔧 AI Governance Allowlists
+### 2. 🔧 AI Governance Devices
+
+
+**Description:**
+Read, per device and per allowlist, whether the device fits that list. Each column reports only what its own list says, so a device is never marked against a list unrelated to its problem; 'Needs attention' narrows the table to the devices with an open verdict.
+
+
+---
+
+<div align="center">
+
+![AI Governance Devices](https://github.com/edamametechnologies/edamame_hub/wiki/images/07b_aigovernance_devices.png)
+
+*Screenshot of AI Governance Devices*
+
+</div>
+
+---
+
+
+---
+
+### 3. 🔧 AI Governance Inventory
+
+
+**Description:**
+The fleet's AI bill of materials: what each inventoried agent carries (sandbox state, blast-radius amplifiers, MCP endpoints, critical subprocesses, reachable secret classes), which agents are observed versus merely installed, which governance harnesses confine them, and every external MCP service the agents can reach with its authentication state. The row answers what it would cost if this agent went rogue.
+
+
+---
+
+<div align="center">
+
+![AI Governance Inventory](https://github.com/edamametechnologies/edamame_hub/wiki/images/07b_aigovernance_inventory.png)
+
+*Screenshot of AI Governance Inventory*
+
+</div>
+
+---
+
+
+---
+
+### 4. 🔧 AI Governance Allowlists
 
 
 **Description:**
