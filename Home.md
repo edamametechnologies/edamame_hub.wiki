@@ -10,7 +10,7 @@ EDAMAME Hub - Feature Documentation
 ## Feature Documentation
 
 ![EDAMAME](https://img.shields.io/badge/EDAMAME-Hub-blue?style=for-the-badge)
-![Features](https://img.shields.io/badge/Features-15-green?style=for-the-badge)
+![Features](https://img.shields.io/badge/Features-16-green?style=for-the-badge)
 
 </div>
 
@@ -32,12 +32,13 @@ EDAMAME Hub - Feature Documentation
 7. [Compliance](https://github.com/edamametechnologies/edamame_hub/wiki/feature-compliance)
 8. [AI Governance](https://github.com/edamametechnologies/edamame_hub/wiki/feature-aigovernance)
 9. [Policies](https://github.com/edamametechnologies/edamame_hub/wiki/feature-policies)
-10. [Security Checks](https://github.com/edamametechnologies/edamame_hub/wiki/feature-securitychecks)
-11. [Groups](https://github.com/edamametechnologies/edamame_hub/wiki/feature-groups)
-12. [Map](https://github.com/edamametechnologies/edamame_hub/wiki/feature-map)
-13. [Settings](https://github.com/edamametechnologies/edamame_hub/wiki/feature-settings)
-14. [Notifications](https://github.com/edamametechnologies/edamame_hub/wiki/feature-notifications)
-15. [GitHub Audit](https://github.com/edamametechnologies/edamame_hub/wiki/feature-audit)
+10. [Managed Configuration](https://github.com/edamametechnologies/edamame_hub/wiki/feature-managedconfig)
+11. [Security Checks](https://github.com/edamametechnologies/edamame_hub/wiki/feature-securitychecks)
+12. [Groups](https://github.com/edamametechnologies/edamame_hub/wiki/feature-groups)
+13. [Map](https://github.com/edamametechnologies/edamame_hub/wiki/feature-map)
+14. [Settings](https://github.com/edamametechnologies/edamame_hub/wiki/feature-settings)
+15. [Notifications](https://github.com/edamametechnologies/edamame_hub/wiki/feature-notifications)
+16. [GitHub Audit](https://github.com/edamametechnologies/edamame_hub/wiki/feature-audit)
 
 ## 📚 Workflows
 
@@ -54,13 +55,17 @@ EDAMAME Hub - Feature Documentation
 9. [Explore the security score](https://github.com/edamametechnologies/edamame_hub/wiki/workflow-explore_security_score)
 10. [Investigate a security check](https://github.com/edamametechnologies/edamame_hub/wiki/workflow-investigate_security_check)
 11. [Set up conditional access](https://github.com/edamametechnologies/edamame_hub/wiki/workflow-setup_conditional_access)
-12. [Create a user group](https://github.com/edamametechnologies/edamame_hub/wiki/workflow-create_group)
-13. [Explore the device map](https://github.com/edamametechnologies/edamame_hub/wiki/workflow-explore_device_map)
-14. [Manage dashboard team members](https://github.com/edamametechnologies/edamame_hub/wiki/workflow-manage_team_members)
-15. [Connect an integration](https://github.com/edamametechnologies/edamame_hub/wiki/workflow-connect_integration)
-16. [Review billing and plans](https://github.com/edamametechnologies/edamame_hub/wiki/workflow-manage_billing)
-17. [Configure notification preferences](https://github.com/edamametechnologies/edamame_hub/wiki/workflow-configure_notifications)
-18. [Work the notification center](https://github.com/edamametechnologies/edamame_hub/wiki/workflow-manage_notifications)
+12. [Create a managed configuration](https://github.com/edamametechnologies/edamame_hub/wiki/workflow-create_managed_configuration)
+13. [Give a group its own configuration](https://github.com/edamametechnologies/edamame_hub/wiki/workflow-managed_configuration_for_group)
+14. [Check what people and devices run](https://github.com/edamametechnologies/edamame_hub/wiki/workflow-check_managed_configuration)
+15. [Edit or delete a managed configuration](https://github.com/edamametechnologies/edamame_hub/wiki/workflow-edit_managed_configuration)
+16. [Create a user group](https://github.com/edamametechnologies/edamame_hub/wiki/workflow-create_group)
+17. [Explore the device map](https://github.com/edamametechnologies/edamame_hub/wiki/workflow-explore_device_map)
+18. [Manage dashboard team members](https://github.com/edamametechnologies/edamame_hub/wiki/workflow-manage_team_members)
+19. [Connect an integration](https://github.com/edamametechnologies/edamame_hub/wiki/workflow-connect_integration)
+20. [Review billing and plans](https://github.com/edamametechnologies/edamame_hub/wiki/workflow-manage_billing)
+21. [Configure notification preferences](https://github.com/edamametechnologies/edamame_hub/wiki/workflow-configure_notifications)
+22. [Work the notification center](https://github.com/edamametechnologies/edamame_hub/wiki/workflow-manage_notifications)
 
 ---
 
@@ -138,6 +143,14 @@ EDAMAME Hub - Feature Documentation
 
 ---
 
+### Managed Configuration
+
+**Description:** Manage the settings of the EDAMAME app and EDAMAME Posture from the Hub: Protection (the Assistant, attack pattern detection and intent divergence detection), the Assistant level (Review or Auto), network capture, the file monitor, LAN auto-scan and sharing AI failure details with the Hub. The Hub manages the EDAMAME software's own settings, never the device itself, and each person accepts the configuration in their EDAMAME app. Each configuration is a layer that selects a target (All targets, EDAMAME app, CI/CD runners, EDAMAME Posture), an operating system and a user group. For each device, the Hub combines every layer that applies to it, setting by setting, and the more specific layer wins. People accept a configuration as a whole and can still change a setting that is not locked; the Devices tab shows, per device and per setting, what the EDAMAME app really runs. Start from a template (Office staff, Developers, Locked down) or from scratch. Only members who joined the workspace with their PIN are managed this way. Every role can read the page; owners and admins create, edit and delete configurations.
+
+**Action:** [📖 View Details](https://github.com/edamametechnologies/edamame_hub/wiki/feature-managedconfig)
+
+---
+
 ### Security Checks
 
 **Description:** Browse the catalog of security checks and benchmarks evaluated across all devices. Filter by OS, view pass rates, severity, dimension, and compliance framework tags, and drill into a check to see which devices pass or fail.
@@ -193,7 +206,7 @@ EDAMAME Hub - Feature Documentation
 
 - **Repository:** [EDAMAME Hub](https://github.com/edamametechnologies/edamame_hub)
 - **Documentation:** Auto-generated from feature definitions
-- **Last Updated:** 2026-11-10 09:35 UTC
+- **Last Updated:** 2026-11-10 13:02 UTC
 
 ---
 

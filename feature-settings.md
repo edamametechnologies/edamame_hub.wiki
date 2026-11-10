@@ -53,7 +53,7 @@ Invite members by email (with a role dropdown), manage Team Members and Pending 
 
 
 **Description:**
-Shows the current plan with a manage action, a monthly/yearly billing toggle (yearly saves 20%), and Free, Business, and Enterprise plan cards with pricing, user/device limits, history retention, and support tiers.
+Shows the current plan with a manage action, a monthly/yearly billing toggle (yearly saves 20%), and Free, Business, and Enterprise plan cards with pricing, user/device limits, history retention, and support tiers. On the Enterprise plan, it also shows the AI Assistant usage per person: each member who joined with their PIN and whose managed configuration turns Protection on gets an EDAMAME Portal account once their EDAMAME app accepts it; devices enrolled from an MDM do not get one. Usage is counted in tokens; what people ask the AI is never shown.
 
 
 ---

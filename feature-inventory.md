@@ -52,7 +52,7 @@ The Workstations endpoint table: an evolution chart and a paginated, searchable,
 
 
 **Description:**
-Comprehensive device view: header (OS, IP, version, city, country, 5-dimension score breakdown), failed and passed security checks as scrollable lists, policy compliance with violation reasons, an event timeline, a security score line chart, and an event score scatter plot. The AI posture card is where an administrator reads one device's agents and accepts a specific cause without leaving the device.
+Comprehensive device view: header (OS, IP, version, city, country, 5-dimension score breakdown), failed and passed security checks as scrollable lists, policy compliance with violation reasons, an event timeline, a security score line chart, and an event score scatter plot. The AI posture card is where an administrator reads one device's agents and accepts a specific cause without leaving the device. The Managed configuration card tells whether the device's EDAMAME app answered the current version of its configuration and follows it.
 
 #### 📝 UI Elements & Data
 
