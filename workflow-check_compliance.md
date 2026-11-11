@@ -10,7 +10,7 @@ Check compliance against a framework
 
 
 > **Overview**
-> Step-by-step guide to measuring your fleet's compliance against an industry framework (e.g. PCI-DSS, ISO 27001, SOC 2, CIS, HIPAA). Selecting a framework tag is read-only, so this walkthrough is safe to run end-to-end.
+> Step-by-step guide to measuring your fleet's compliance against an industry framework (e.g. SOC 2, ISO 27001, CIS). Selecting a framework tag is read-only, so this walkthrough is safe to run end-to-end.
 
 ➡️ [View the related feature](https://github.com/edamametechnologies/edamame_hub/wiki/feature-compliance)
 
@@ -38,7 +38,7 @@ Open the Compliance page from the Security section of the sidebar. Before a fram
 ### 2. Pick a framework from the dropdown
 
 
-The framework selector opens as a dropdown listing every framework available in your workspace (in the demo: ISO 27001, NIST 800-53, PCI-DSS, and SOC 2). Click the framework you want to measure your fleet against.
+The framework selector opens as a dropdown listing every framework tag available in your workspace (in the demo workspace, simulated tags such as ISO 27001 and SOC 2). Click the framework you want to measure your fleet against.
 
 
 ---

@@ -121,7 +121,7 @@ EDAMAME Hub - Feature Documentation
 
 ### Compliance
 
-**Description:** Track compliance against industry frameworks (e.g. PCI-DSS, ISO 27001, SOC 2, CIS, HIPAA). Pick a framework tag to see current and live compliance, historical trends, and per-device and per-check rankings.
+**Description:** Track compliance against industry frameworks (e.g. SOC 2, ISO 27001, CIS). Pick a framework tag to see current and live compliance, historical trends, and per-device and per-check rankings.
 
 **Action:** [📖 View Details](https://github.com/edamametechnologies/edamame_hub/wiki/feature-compliance)
 
@@ -206,7 +206,7 @@ EDAMAME Hub - Feature Documentation
 
 - **Repository:** [EDAMAME Hub](https://github.com/edamametechnologies/edamame_hub)
 - **Documentation:** Auto-generated from feature definitions
-- **Last Updated:** 2026-11-10 13:02 UTC
+- **Last Updated:** 2026-11-11 12:17 UTC
 
 ---
 
