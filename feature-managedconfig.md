@@ -1,9 +1,5 @@
-
 Managed Configuration
 =====================
-
-
-
 
 * [🔐 Managed Configuration](#-managed-configuration)
 	* [⚙️ Sub-Features](#-sub-features)

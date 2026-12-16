@@ -1,4 +1,3 @@
-
 Explore the security score
 ==========================
 

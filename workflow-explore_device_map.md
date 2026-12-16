@@ -1,4 +1,3 @@
-
 Explore the device map
 ======================
 

@@ -1,9 +1,5 @@
-
 Compliance
 ==========
-
-
-
 
 * [🔐 Compliance](#-compliance)
 	* [⚙️ Sub-Features](#-sub-features)

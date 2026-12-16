@@ -1,4 +1,3 @@
-
 Investigate a security check
 ============================
 

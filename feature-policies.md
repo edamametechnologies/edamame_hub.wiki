@@ -1,9 +1,5 @@
-
 Policies
 ========
-
-
-
 
 * [🔐 Policies](#-policies)
 	* [⚙️ Sub-Features](#-sub-features)

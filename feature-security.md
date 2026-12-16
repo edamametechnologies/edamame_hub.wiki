@@ -1,9 +1,5 @@
-
 Security Score
 ==============
-
-
-
 
 * [🔐 Security Score](#-security-score)
 	* [⚙️ Sub-Features](#-sub-features)

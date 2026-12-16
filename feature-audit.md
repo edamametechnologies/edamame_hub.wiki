@@ -1,9 +1,5 @@
-
 GitHub Audit
 ============
-
-
-
 
 * [🔐 GitHub Audit](#-github-audit)
 	* [⚙️ Sub-Features](#-sub-features)

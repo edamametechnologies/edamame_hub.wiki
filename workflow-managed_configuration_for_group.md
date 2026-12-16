@@ -1,4 +1,3 @@
-
 Give a group its own configuration
 ==================================
 

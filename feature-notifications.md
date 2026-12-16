@@ -1,9 +1,5 @@
-
 Notifications
 =============
-
-
-
 
 * [🔐 Notifications](#-notifications)
 	* [⚙️ Sub-Features](#-sub-features)

@@ -1,4 +1,3 @@
-
 Handle a security escalation
 ============================
 

@@ -1,9 +1,5 @@
-
 Onboarding
 ==========
-
-
-
 
 * [🔐 Onboarding](#-onboarding)
 	* [⚙️ Sub-Features](#-sub-features)

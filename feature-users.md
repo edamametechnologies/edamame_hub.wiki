@@ -1,9 +1,5 @@
-
 Users
 =====
-
-
-
 
 * [🔐 Users](#-users)
 	* [⚙️ Sub-Features](#-sub-features)

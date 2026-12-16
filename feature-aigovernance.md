@@ -1,9 +1,5 @@
-
 AI Governance
 =============
-
-
-
 
 * [🔐 AI Governance](#-ai-governance)
 	* [⚙️ Sub-Features](#-sub-features)

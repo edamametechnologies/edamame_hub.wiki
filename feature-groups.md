@@ -1,9 +1,5 @@
-
 Groups
 ======
-
-
-
 
 * [🔐 Groups](#-groups)
 	* [⚙️ Sub-Features](#-sub-features)

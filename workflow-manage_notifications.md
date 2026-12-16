@@ -1,4 +1,3 @@
-
 Work the notification center
 ============================
 

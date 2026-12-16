@@ -1,4 +1,3 @@
-
 Find and investigate a user
 ===========================
 

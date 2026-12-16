@@ -1,9 +1,5 @@
-
 Engagement
 ==========
-
-
-
 
 * [🔐 Engagement](#-engagement)
 	* [⚙️ Sub-Features](#-sub-features)

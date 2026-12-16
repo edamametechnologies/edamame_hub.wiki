@@ -1,4 +1,3 @@
-
 Investigate an endpoint
 =======================
 

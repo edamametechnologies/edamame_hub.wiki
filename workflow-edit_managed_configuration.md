@@ -1,4 +1,3 @@
-
 Edit or delete a managed configuration
 ======================================
 

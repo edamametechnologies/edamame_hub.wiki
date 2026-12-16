@@ -1,9 +1,5 @@
-
 Settings
 ========
-
-
-
 
 * [🔐 Settings](#-settings)
 	* [⚙️ Sub-Features](#-sub-features)

@@ -1,4 +1,3 @@
-
 Check what people and devices run
 =================================
 

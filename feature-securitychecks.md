@@ -1,9 +1,5 @@
-
 Security Checks
 ===============
-
-
-
 
 * [🔐 Security Checks](#-security-checks)
 	* [⚙️ Sub-Features](#-sub-features)

@@ -1,9 +1,5 @@
-
 Endpoints
 =========
-
-
-
 
 * [🔐 Endpoints](#-endpoints)
 	* [⚙️ Sub-Features](#-sub-features)

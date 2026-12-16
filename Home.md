@@ -1,4 +1,3 @@
-
 EDAMAME Hub - Feature Documentation
 ===================================
 
@@ -206,7 +205,7 @@ EDAMAME Hub - Feature Documentation
 
 - **Repository:** [EDAMAME Hub](https://github.com/edamametechnologies/edamame_hub)
 - **Documentation:** Auto-generated from feature definitions
-- **Last Updated:** 2026-12-10 09:45 UTC
+- **Last Updated:** 2026-12-16 13:38 UTC
 
 ---
 

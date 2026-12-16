@@ -1,4 +1,3 @@
-
 Invite and onboard end users
 ============================
 

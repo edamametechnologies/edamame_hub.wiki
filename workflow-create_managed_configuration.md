@@ -1,4 +1,3 @@
-
 Create a managed configuration
 ==============================
 

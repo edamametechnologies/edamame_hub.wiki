@@ -1,9 +1,5 @@
-
 Map
 ===
-
-
-
 
 * [🔐 Map](#-map)
 	* [⚙️ Sub-Features](#-sub-features)
